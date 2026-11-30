@@ -9,13 +9,13 @@
         "test": "tsc -p tsconfig.json && vitest run --config vitest.config.ts"
     },
     "devDependencies": {
-        "@nx/devkit": "24.0.6",
+        "@nx/devkit": "24.1.0",
         "@pixel-brewery/mosaik-themes": "0.1.218",
         "@pixel-brewery/remote-core": "workspace:*",
         "@pixel-brewery/remote-protocol": "workspace:*",
         "@pixel-brewery/remote-testing": "workspace:*",
         "@typescript/native": "npm:typescript@7.0.2",
-        "nx": "24.0.6",
+        "nx": "24.1.0",
         "typedoc": "0.28.20",
         "typedoc-plugin-markdown": "4.14.1",
         "typescript": "npm:@typescript/typescript6@6.0.2",
