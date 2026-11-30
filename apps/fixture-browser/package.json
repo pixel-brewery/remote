@@ -5,7 +5,7 @@
     "license": "MIT",
     "name": "@pixel-brewery/remote-fixture-browser",
     "dependencies": {
-        "@capacitor/core": "8.6.2",
+        "@capacitor/core": "8.6.3",
         "@pixel-brewery/mosaik-elements-foundation": "0.1.218",
         "@pixel-brewery/mosaik-themes": "0.1.218",
         "@pixel-brewery/remote-browser": "workspace:*",
