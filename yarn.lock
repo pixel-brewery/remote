@@ -1840,16 +1840,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@pixel-brewery/mosaik-mcp@npm:0.1.218":
-  version: 0.1.218
-  resolution: "@pixel-brewery/mosaik-mcp@npm:0.1.218::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40pixel-brewery%2Fmosaik-mcp%2F0.1.218%2F445467661faa4f0619443d8e1ebf2e430ccdf0d6"
+"@pixel-brewery/mosaik-icons@npm:0.1.235":
+  version: 0.1.235
+  resolution: "@pixel-brewery/mosaik-icons@npm:0.1.235::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40pixel-brewery%2Fmosaik-icons%2F0.1.235%2Fb970f30682a4441f96acb5d949ea6979e78e2238"
+  dependencies:
+    tslib: "npm:^2.9.1"
+  checksum: 10c0/4afa70d91b4f8ef4600397fc18404a04448ad90478422b349d45a4bc3f3258d2f8d48a9327a0d1fadbe4e09b36ed9894ecaf765737ac2fbeb7909421f11d1785
+  languageName: node
+  linkType: hard
+
+"@pixel-brewery/mosaik-mcp@npm:0.1.235":
+  version: 0.1.235
+  resolution: "@pixel-brewery/mosaik-mcp@npm:0.1.235::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40pixel-brewery%2Fmosaik-mcp%2F0.1.235%2Faa91811ea175d6664359081430c9e42ef8424a95"
   dependencies:
     "@modelcontextprotocol/sdk": "npm:^1.32.2"
     chroma-js: "npm:^3.3.0"
     zod: "npm:^4.6.7"
   bin:
     mosaik-mcp: dist/main.js
-  checksum: 10c0/9b68534fcd28d3d8c2f729b0058602e1c6e492049ad1c0c5d70bd74c1322fa0c01700c900e30a970e2ccb50633a22e832fa57f16a2e5be9d68e2ac018757eb2f
+  checksum: 10c0/e59a027f831ae889b885119f0251403bbe6aceb8509b2c8390ab14a817c36ca220279af2e5b630535016d3865f67cad92fcaaf79ccf7d7f9a3d634346fea8f39
   languageName: node
   linkType: hard
 
@@ -2056,8 +2065,8 @@ __metadata:
     "@nx/devkit": "npm:24.1.0"
     "@nx/js": "npm:24.1.0"
     "@pixel-brewery/mosaik-elements-foundation": "npm:0.1.218"
-    "@pixel-brewery/mosaik-icons": "npm:0.1.218"
-    "@pixel-brewery/mosaik-mcp": "npm:0.1.218"
+    "@pixel-brewery/mosaik-icons": "npm:0.1.235"
+    "@pixel-brewery/mosaik-mcp": "npm:0.1.235"
     "@pixel-brewery/mosaik-themes": "npm:0.1.218"
     "@playwright/test": "npm:1.65.1"
     "@swc/helpers": "npm:~0.5.18"
@@ -5253,7 +5262,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tslib@npm:2.9.1, tslib@npm:^2.0.3, tslib@npm:^2.1.0, tslib@npm:^2.3.0, tslib@npm:^2.4.0":
+"tslib@npm:2.9.1, tslib@npm:^2.0.3, tslib@npm:^2.1.0, tslib@npm:^2.3.0, tslib@npm:^2.4.0, tslib@npm:^2.9.1":
   version: 2.9.1
   resolution: "tslib@npm:2.9.1"
   checksum: 10c0/8ff46e7a4d19fa62c23483c89cf5ccc3906e742ef6e6d60bd3826b686143b300b4f6f04161cc1cf31a6b11fe70e1058ae4d4e4a108b5c68326d469684736a83c
