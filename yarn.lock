@@ -1234,30 +1234,30 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@capacitor/android@npm:8.6.3":
-  version: 8.6.3
-  resolution: "@capacitor/android@npm:8.6.3"
+"@capacitor/android@npm:9.0.0":
+  version: 9.0.0
+  resolution: "@capacitor/android@npm:9.0.0"
   peerDependencies:
-    "@capacitor/core": ^8.6.0
-  checksum: 10c0/ea71544237cfbaa29a010234bbae8444ae8016055ea6674176eb11336cded64d1789e6c31bdf13c72758923b70cd349d5386e9e2594317c2d6a599ac9762a0a1
+    "@capacitor/core": ^9.0.0
+  checksum: 10c0/594af9684f3066f65a0fbca1dfbd832f2b262007b19006d7dbeacfc62414edd9dbe3bb3cd2a04dc0eb7ee73bac96b8f4639e198720349eff36217539e71111a6
   languageName: node
   linkType: hard
 
-"@capacitor/core@npm:8.6.3":
-  version: 8.6.3
-  resolution: "@capacitor/core@npm:8.6.3"
+"@capacitor/core@npm:9.0.0":
+  version: 9.0.0
+  resolution: "@capacitor/core@npm:9.0.0"
   dependencies:
     tslib: "npm:^2.1.0"
-  checksum: 10c0/e7e31d68b5a913d92a540728938999abd98d8a0a407259b2f20e1776815976ba83bdc33eca539601e43ec8feb27fc6b25c4b28c23cfd7637d9cd478cb3a629b4
+  checksum: 10c0/d92162e3da79ddfbd9ae525e49b43dbcd982aac4ffb27cc241783b89ed7a90c634139218862eb9c0b4c91678ccb4c25e10731b0fa8f1edcfa1cbf197a910ec07
   languageName: node
   linkType: hard
 
-"@capacitor/ios@npm:8.6.3":
-  version: 8.6.3
-  resolution: "@capacitor/ios@npm:8.6.3"
+"@capacitor/ios@npm:9.0.0":
+  version: 9.0.0
+  resolution: "@capacitor/ios@npm:9.0.0"
   peerDependencies:
-    "@capacitor/core": ^8.6.0
-  checksum: 10c0/af11c28abb92c60df651b9f4317861bc19c3d62c5f427146bb63cf276569c7617b26f3f208afb35b5ead6e9304749bd421d568aa0bac7a661477a25736e76ba2
+    "@capacitor/core": ^9.0.0
+  checksum: 10c0/e54ce9c67dc7ad2e6042cde87af0bb4bea36baefd9b28e2f05acf3d6256470f5e6d522710b1f44e682691e2d59ea178bc3da638dc09083134663d9292216ec18
   languageName: node
   linkType: hard
 
@@ -1962,7 +1962,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@pixel-brewery/remote-fixture-browser@workspace:apps/fixture-browser"
   dependencies:
-    "@capacitor/core": "npm:8.6.3"
+    "@capacitor/core": "npm:9.0.0"
     "@pixel-brewery/mosaik-elements-foundation": "npm:0.1.218"
     "@pixel-brewery/mosaik-themes": "npm:0.1.218"
     "@pixel-brewery/remote-browser": "workspace:*"
@@ -2011,9 +2011,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@pixel-brewery/remote-fixture-mobile@workspace:apps/fixture-mobile"
   dependencies:
-    "@capacitor/android": "npm:8.6.3"
-    "@capacitor/core": "npm:8.6.3"
-    "@capacitor/ios": "npm:8.6.3"
+    "@capacitor/android": "npm:9.0.0"
+    "@capacitor/core": "npm:9.0.0"
+    "@capacitor/ios": "npm:9.0.0"
     "@pixel-brewery/remote-capacitor": "workspace:*"
     "@pixel-brewery/remote-fixture-browser": "workspace:*"
   languageName: unknown
@@ -2054,9 +2054,9 @@ __metadata:
   resolution: "@pixel-brewery/remote-workspace@workspace:."
   dependencies:
     "@angular/core": "npm:22.3.2"
-    "@capacitor/android": "npm:8.6.3"
-    "@capacitor/core": "npm:8.6.3"
-    "@capacitor/ios": "npm:8.6.3"
+    "@capacitor/android": "npm:9.0.0"
+    "@capacitor/core": "npm:9.0.0"
+    "@capacitor/ios": "npm:9.0.0"
     "@floating-ui/dom": "npm:1.8.0"
     "@fontsource-variable/inter": "npm:5.3.0"
     "@lit-labs/virtualizer": "npm:2.1.1"
