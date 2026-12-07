@@ -39,7 +39,7 @@
         "release:verify": "nx run nx-tasks:packages:release:verify"
     },
     "devDependencies": {
-        "@angular/core": "22.3.0",
+        "@angular/core": "22.3.2",
         "@capacitor/android": "8.6.3",
         "@capacitor/core": "8.6.3",
         "@capacitor/ios": "8.6.3",
