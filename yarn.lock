@@ -5,13 +5,13 @@ __metadata:
   version: 10
   cacheKey: 10c0
 
-"@angular/core@npm:22.3.2":
-  version: 22.3.2
-  resolution: "@angular/core@npm:22.3.2"
+"@angular/core@npm:22.3.3":
+  version: 22.3.3
+  resolution: "@angular/core@npm:22.3.3"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
-    "@angular/compiler": 22.3.2
+    "@angular/compiler": 22.3.3
     rxjs: ^6.5.3 || ^7.4.0
     zone.js: ~0.15.0 || ~0.16.0
   peerDependenciesMeta:
@@ -19,7 +19,7 @@ __metadata:
       optional: true
     zone.js:
       optional: true
-  checksum: 10c0/bd835776c2bdf74d061e324fdaab133d06709350a7915b006c71b933eff9a83139552a87506a417f8fa383ff936bab43ef3f58d8fbabf27569d0f085a832523d
+  checksum: 10c0/762aa7c06d064a2923864e11fd491a3a49ff482184618242ad6b8df05d39a38ed00d454572332ed7bb23c1b1a078cc695bedf0192c511d38af87fe04131eae0d
   languageName: node
   linkType: hard
 
@@ -2053,7 +2053,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@pixel-brewery/remote-workspace@workspace:."
   dependencies:
-    "@angular/core": "npm:22.3.2"
+    "@angular/core": "npm:22.3.3"
     "@capacitor/android": "npm:8.6.3"
     "@capacitor/core": "npm:8.6.3"
     "@capacitor/ios": "npm:8.6.3"
