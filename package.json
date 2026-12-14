@@ -60,7 +60,7 @@
         "@types/ws": "8.18.2",
         "@typescript/native": "npm:typescript@7.0.2",
         "chroma-js": "3.3.0",
-        "electron": "45.6.1",
+        "electron": "45.7.0",
         "lit": "3.3.3",
         "nx": "24.1.1",
         "playwright": "1.66.0",
