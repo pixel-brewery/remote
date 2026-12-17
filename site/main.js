@@ -1,10 +1,10 @@
 // #region Imports
 import 'reflect-metadata';
-import { ThemeService } from '@pixel-brewery/mosaik-elements-foundation/dist/theming/ThemeService';
-import '@pixel-brewery/mosaik-elements-foundation/dist/controls/components/buttons/anchor/AnchorElement';
-import '@pixel-brewery/mosaik-elements-foundation/dist/controls/components/buttons/button/ButtonElement';
-import '@pixel-brewery/mosaik-elements-foundation/dist/controls/components/media/image/ImageElement';
-import '@pixel-brewery/mosaik-elements-foundation/dist/controls/components/grouping/card/CardElement';
+import { ThemeService } from '@pixel-brewery/mosaik-elements-foundation/components/theming';
+import '@pixel-brewery/mosaik-elements-foundation/components/anchor';
+import '@pixel-brewery/mosaik-elements-foundation/components/button';
+import '@pixel-brewery/mosaik-elements-foundation/components/image';
+import '@pixel-brewery/mosaik-elements-foundation/components/card';
 import theme from './theme/remoteTheme.json';
 // #endregion
 

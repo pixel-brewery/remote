@@ -426,5 +426,10 @@
         "short": "150ms",
         "medium": "200ms",
         "long": "300ms"
+    },
+    "motion": {
+        "springSnap": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "springSoft": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "effect": "cubic-bezier(0.22, 1, 0.36, 1)"
     }
 }

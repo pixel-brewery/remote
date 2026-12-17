@@ -1,5 +1,5 @@
 // #region Imports
-import { ThemeService } from '@pixel-brewery/mosaik-elements-foundation/dist/theming/ThemeService';
+import { ThemeService } from '@pixel-brewery/mosaik-elements-foundation/components/theming';
 import theme from './fixtureTheme.json' with { type: 'json' };
 // #endregion
 
