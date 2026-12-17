@@ -169,7 +169,7 @@ permission failure remains visible instead of being converted into a test pass.
 
 The published Mosaik `0.1.205` declaration graph has a recorded strict-consumer
 issue ([Mosaik #1397](https://github.com/RueDeRennes/mosaik/issues/1397)). Native Web
-Component registration in the current `0.1.213` integration retains its ordinary JavaScript runtime boundary; all owned
+Component registration in the current `0.1.261` integration imports the public `components/<name>` entries and retains its ordinary JavaScript runtime boundary; all owned
 connection, application and acceptance contracts remain strict TypeScript. No
 vendor file, declaration suppression or global `skipLibCheck` was introduced to
 hide this application failure.
