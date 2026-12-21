@@ -14,9 +14,9 @@
     "devDependencies": {
         "@pixel-brewery/remote-fixture-browser": "workspace:*",
         "@pixel-brewery/remote-fixture-host": "workspace:*",
-        "@playwright/test": "1.66.0",
+        "@playwright/test": "1.66.1",
         "electron": "45.7.0",
-        "playwright": "1.66.0",
+        "playwright": "1.66.1",
         "vite": "8.4.2"
     },
     "scripts": {
