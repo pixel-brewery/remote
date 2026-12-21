@@ -1406,10 +1406,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource-variable/inter@npm:5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource-variable/inter@npm:5.3.1"
-  checksum: 10c0/2a60ab350b2f0c7dad7efd85eafb8bfa9040dc090cb4c9bf09b5f2f3eea8298a5bf846fb8b7d9eb49ce8981eb42f543bfb629d6fd11ab0057b702bde5041e18a
+"@fontsource-variable/inter@npm:5.3.2":
+  version: 5.3.2
+  resolution: "@fontsource-variable/inter@npm:5.3.2"
+  checksum: 10c0/611eb8eb357bd8379c4ae65fa791876c22c1044c9516916a043bc1b99da1858b3b9082221c4bcbd8c186d6b88687f1cf93a0ed58c1216e5d145112995cf2e771
   languageName: node
   linkType: hard
 
@@ -2048,7 +2048,7 @@ __metadata:
     "@capacitor/core": "npm:8.6.3"
     "@capacitor/ios": "npm:8.6.3"
     "@floating-ui/dom": "npm:1.8.0"
-    "@fontsource-variable/inter": "npm:5.3.1"
+    "@fontsource-variable/inter": "npm:5.3.2"
     "@lit-labs/virtualizer": "npm:2.1.1"
     "@lit/context": "npm:1.1.6"
     "@lit/task": "npm:1.0.3"
