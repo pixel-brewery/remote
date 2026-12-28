@@ -18,7 +18,7 @@ android {
     testOptions { unitTests.isReturnDefaultValues = true }
 }
 kotlin { jvmToolchain(21) }
-val ktor = "3.6.2"
+val ktor = "3.6.3"
 dependencies {
     api(project(":capacitor-android"))
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
